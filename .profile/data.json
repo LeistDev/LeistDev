@@ -1,29 +1,29 @@
 {
- "key": "b37431bf",
+ "key": "782f4658",
  "stars": 7,
- "contributions": 1054,
- "repos": 17,
+ "contributions": 1060,
+ "repos": 16,
  "followers": 13,
  "languages": [
   [
    "Python",
-   772328
+   703609
   ],
   [
    "Java",
    265275
   ],
   [
-   "JavaScript",
-   212682
+   "HTML",
+   120253
   ],
   [
-   "HTML",
-   159159
+   "JavaScript",
+   117720
   ],
   [
    "CSS",
-   84069
+   11120
   ]
  ],
  "days": [
@@ -113,7 +113,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 6,
     "day": 8,
     "today": true
    },
@@ -124,7 +124,7 @@
   ]
  ],
  "streak": {
-  "current": 9,
+  "current": 10,
   "longest": 13
  },
  "pins": [
@@ -256,15 +256,6 @@
    "fork": false,
    "stars": 1,
    "language": null,
-   "topics": []
-  },
-  {
-   "name": "GAZ-Project",
-   "url": "https://github.com/LeistDev/GAZ-Project",
-   "text": "Kvantorium (ШРД) project.",
-   "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
    "topics": []
   },
   {

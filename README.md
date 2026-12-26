@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/statement.png" width="100%" alt="A note on craft: Good software feels inevitable. It does one thing well — then gets out of the way.">
+  <img src="assets/statement.webp" width="100%" alt="A note on craft: Good software feels inevitable. It does one thing well — then gets out of the way.">
 </p>
 
 <p align="center">
